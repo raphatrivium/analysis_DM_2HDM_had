@@ -1,1 +1,35 @@
 To be completed
+
+
+1 - The Start (Do once per machine)
+
+
+Choose yout directory and clone the git:
+
+```git clone https://github.com/raphatrivium/analysis_DM_2HDM_had.git```
+
+Get inside the folder:
+
+```cd analysis_DM_2HDM_had```
+
+Clone the HEPHERO git:
+
+```git clone https://github.com/DESY-CBPF-UERJ/HEPHero.git```
+
+Create an python enviroment to work:
+
+```python3 -m venv myenv```
+
+and activate it:
+
+```source myenv/bin/activate```
+
+After the update go to the folder ```PyLib``` inside HEPHero:
+
+```cd HEPHero/PyLib/```
+
+and execute the file ```update.sh``` to install several packages needed to work with the output of the HEPHero framework (h5 file):
+
+```bash update.sh```
+
+
